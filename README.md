@@ -1,4 +1,4 @@
-# MediSlot Clinic Appointment Booking System (ITUE301 - Set B)
+# MediSlot Clinic Appointment Booking System (ITUE301 - Set B) (D25CS114)
 
 A full-stack clinic appointment booking platform built with **React (Vite)**, **Express.js**, and **MongoDB (Mongoose)**.
 
